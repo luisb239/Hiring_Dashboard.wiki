@@ -40,3 +40,54 @@
 
 - Established contacts between advisors
 - Discussed possible extension of the project by including a mobile app
+---
+# Meeting 16/03/2020
+* Date: 16/03/2020 15:00-15:40
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+- CV is not necessarily a file in a database
+- Office 365 Identity Provider
+- Possible integration of another project for user authentication
+- For now, a simple Passport authentication module
+- The process is kept open while the candidate hasn't started working for such position
+- Hardware Architecture
+- Alter to optional functionalities
+- Refinement or improvements
+- Add to assumptions the association of tasks with tests
+---
+# Meeting 18/03/2020
+Date: 18/03/2020 14:30-15:00
+Location: Video Call
+People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+- Presented initial prototype
+- Presented EA model. Agreed
+
+- Interview details, score, candidate seniority(optional), Starting Date
+  - [x] Several attributes with different data types(facilitates queries, how to implement?), or a single text attribute which englobes all the attributes(not queryable, easy to implement).
+
+- Job opportunities owners and recruiters permissions
+  - [x] Can job owners affect the process phase of candidates(Withdrawn, Rejected Client,..), as recruiters do?
+
+- [x] Excel - "Data de envio da descrição do perfil", "Estado CSL" ?? → Centro de Serviços, configurável
+- [x] Requerimentos para a apresentação - PowerPoint??
+
+## DB
+
+- Candidate's Profile Info stored as text attribute, single column.
+- Other Candidates attributes:
+  - available (if a candidate is available for other opportunities),
+  - unavailability_reason (only useful when available = false, NULL otherwise),
+  - opportunities_profile (opportunities the candidate might be interested in the future).
+- Candidate attribute Started?
+
+## Assumptions
+
+- Job opportunity owner creates a job request and assigns a recruitment team.
+- Recruitment team identifies candidates for the position filling their CV(attribute in DB).
+- After the candidate has been assigned to a job request, he is required to undertake a number of steps to be accepted for the job.
+- Those steps require, among others, technical/organizational interviews, on which the recruitment team will evaluate the candidate and update the candidate profile(Profile Info).
+- Each step will have its own notes: Technical Interview(interview details, score,...), Job Offer(Relevant remarks), Offer Accepted(Starting Date).
+- If the candidate wasn't able to follow all the required steps of a former opportunity (unavailability_reason) he might be available for other opportunities (available, opportunities_profile).
+- The entire process of recruitment is only completed once the candidate starts his duties.
