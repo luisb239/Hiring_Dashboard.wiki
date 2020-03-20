@@ -5,76 +5,97 @@
 ### **Students**:
 
 - Gonçalo Pestana
-  - Nº 43520
-  - A43520@alunos.isel.pt
-  - 930544715
+    - Nº 43520
+    - A43520@alunos.isel.pt
+    - 930544715
 - Luís Barros
-  - Nº 43553
-  - A43553@alunos.isel.pt
-  - 933914670
+    - Nº 43553
+    - A43553@alunos.isel.pt
+    - 933914670
 - Pedro Tereso
-  - Nº 44015
-  - A44015@alunos.isel.pt
-  - 966757198
+    - Nº 44015
+    - A44015@alunos.isel.pt
+    - 966757198
 
 ### Coordinators:
 
 - João Pereira (Gfi)
-  - joao.pereira@gfi.world
-  - 965885794
+    - joao.pereira@gfi.world
+    - 965885794
 - Filipe Freitas (ISEL)
-  - ffreitas@cc.isel.ipl.pt
-  - 917710387
+    - ffreitas@cc.isel.ipl.pt
+    - 917710387
 
-## Title
+## **Title**
 
-Development of a web application to support the recruitment process of an IT business.
+Hiring Dashboard
 
-## Background
+## **Background**
 
-With technology's exponential increase, businesses face the necessity to implement newer and improved solutions so they can strive for relevancy in this ever-growing market. To fulfil these needs, IT companies come into play. They are tasked with providing other businesses with the human resources necessary to implement such solutions. The main accountable for making sure business requests for personnel are successfully met is the company's Recruitment Management team that, even though are the best suited to complete this task, are still in search of a tool that allows them to do their job more efficiently. The main aim of this project is to develop a tool that supports the hiring process for an IT company, more specifically Gfi Portugal. The solution will most likely be a responsive mobile-first web application consisting of several views of the hiring process, allowing recruiters, recruitment managers and even candidates to access current requests and their state.
+Gfi recruitment process has evolved beyond the functionalities available from the tools currently used within the company.
 
-## Objectives
+When searching for a new employee, a process made of several steps, each lead by different people, demands a collaborative tool that may implement a workflow and provide a central information repository where every stakeholder may consult the real-time up-to-date information and take action.
 
-- To develop a web app responsible for managing hiring processes and its candidates.
-- To design an entire system for recruiting management.
-- To implement a system capable of following the stream of a hiring request and its several steps.
-- To identify, as to implement, best practices into the making of a high scale project.
-- To meet the specifications required by Gfi Portugal and further enrich the project.
+The main aim of this project is to develop a system that supports the hiring process for an IT company, more specifically Gfi Portugal. The solution will most likely be a responsive mobile-first web application consisting of several views of the hiring process, allowing recruiters, recruitment managers and even candidates to access current requests and their state.
 
-## Justification
+## **Objectives**
 
-This project allows us to dive into the development of a complete Web Application from top to bottom and apply it in a real-world application. It also enables to experience what is like to cooperate with a company like Gfi. The topic further grants us the opportunity to showcase and test our knowledge acquired during this course from subjects such as Internet Programming, Software Laboratory, Web Application Development and Information Systems. The project will also be our first chance to tackle a project of big dimensions like this.
+- Develop a web app responsible for managing hiring processes and its candidates.
+- Design an entire system for recruiting management.
+- Implement a system capable of following the workflow of a hiring request and its several steps.
+- Identify and implement the best practices surrounding the making of a high scale project.
+- Meet the specifications required by Gfi Portugal and further enrich the project.
 
-## Scope
+## **Justification**
+
+This project requires diving into the development of a complete Web Application from top to bottom and apply it in a real-world scenario. It also enables cooperation with a company like Gfi.
+
+The topic further grants the opportunity to showcase and test the knowledge acquired from subjects such as Internet Programming, Software Laboratory, Web Application Development and Information Systems. It will also be the first chance to tackle a project of large dimensions.
+
+## **Scope**
 
 The functional scope of the project, and the resulting web app, is suitable for any core business in need of:
 
-- creating a hiring process;
-- managing candidates and assigning them to hire requests;
-- following the hiring procedure steps leading to the recruitment of a candidate;
-- checking the state of a hiring inquiry.
+- Having a workflow for a hiring process that allows sharing information with multiple stakeholders.
+- Managing multiple candidates and assigning them to multiple hiring requests.
+- Following the hiring procedure steps leading to the recruitment of a candidate.
+- Checking the state of a hiring request.
 
-## Approach and deliverables
+## **Approach and Deliverables**
 
-We're waiting to know if there will be any more details or requirements
+### Approach
 
-## Major milestones
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/547e649c-ab44-45c9-9c09-1629c03af91c/Software_Architeture.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/547e649c-ab44-45c9-9c09-1629c03af91c/Software_Architeture.png)
 
-These are the main milestones that were established at the beginning of the semester:
+Software Architecture
+
+### Deliverables
+
+- User manual.
+- Unit tests.
+- Integration tests.
+- Working web app.
+- Final report.
+
+## **Major milestones**
+
+These are the milestones that we are able to establish from initial planning:
 
 - Project Proposal → March 16th, 2020
+- Data Model Implementation → March 23rd, 2020
 - Report (initial version) and individual presentation → May 4th, 2020
+- Functional Requirements Definition→ May 11th, 2020
+- Technical Requirements Definition → May 18th, 2020
 - Poster and Beta Version → June 1st, 2020
 - Final Version → July 25th, 2020
 
-## Constraints and assumptions
+## **Constraints and assumptions**
 
-- The only technologies that are missing skills are Angular and TypeScript;
-- If Angular support is required the company is willing to aid in that matter, however, all interactions would be restricted by the company's personnel work agenda;
-- Deliveries and milestones can not be exceeded, with no exception.
+- The only technologies for which the skills are missing are Angular and TypeScript.
+- If Angular support is required the company is willing to aid in that matter, however, all interactions would be restricted by the company's personnel work agenda.
+- Deliveries and milestones cannot be exceeded, with no exception.
 
-## Keywords
+## **Keywords**
 
 - Recruitment
 - Kanban Board
@@ -82,18 +103,20 @@ These are the main milestones that were established at the beginning of the seme
 - Postgres
 - Angular
 - Node.Js
+- TypeScript
+- Responsive
 
-## Resources
+## **Resources**
 
-The project is expected to make use of hardware and software that is freely available to us at Gfi Portugal or ISEL. In any event, Gfi Portugal is prepared to pay additional developer licenses if they can be justified such as domains for deployment.
+The project is expected to make use of hardware and software that is freely available to us at Gfi Portugal or ISEL. In any event, Gfi Portugal is available to assess further needs and discuss possible solutions.
 
-## Risks
+## **Risks**
 
-Given that this project will make use of two technologies that we are unfamiliar with, those being Angular and TypeScript, it may impose a risk if we delve into major problems that derive from the use of those same technologies.
+Given that this project will make use of two unfamiliar technologies, Angular and TypeScript, there is a risk of delving into major problems due to the use of those technologies.
 
 Even though the company is willing to assist us with any development issues, their work schedule is a factor to keep in mind.
 
-## Project organization
+## **Project organization**
 
 The project will be conducted by Gonçalo Pestana, Luís Barros and Pedro Tereso. The project supervisors will be João Pereira, of Gfi Portugal and Professor Filipe Freitas, of ISEL. The client sponsor is Gfi Portugal. The main user contact and representative will be João Pereira.
 
