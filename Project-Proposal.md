@@ -1,5 +1,3 @@
-# Project Proposal
-
 ## Contacts
 
 ### **Students**:
