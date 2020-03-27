@@ -57,7 +57,7 @@
 - Office 365 Identity Provider
 - Possible integration of another project for user authentication
 - For now, a simple Passport authentication module
-- The process is kept open while the candidate hasn't started working for such position
+- The process is kept open while the candidate hasn't started working for such a position
 - Hardware Architecture
 - Alter to optional functionalities
 - Refinement or improvements
@@ -93,9 +93,9 @@
 
 - Job opportunity owner creates a job request and assigns a recruitment team.
 - Recruitment team identifies candidates for the position filling their CV(attribute in DB).
-- After the candidate has been assigned to a job request, he is required to undertake a number of steps to be accepted for the job.
+- After the candidate has been assigned to a job request, he is required to undertake several steps to be accepted for the job.
 - Those steps require, among others, technical/organizational interviews, on which the recruitment team will evaluate the candidate and update the candidate profile(Profile Info).
-- Each step will have its own notes: Technical Interview(interview details, score,...), Job Offer(Relevant remarks), Offer Accepted(Starting Date).
+- Each step will have its notes: Technical Interview(interview details, score,...), Job Offer(Relevant remarks), Offer Accepted(Starting Date).
 - If the candidate wasn't able to follow all the required steps of a former opportunity (unavailability_reason) he might be available for other opportunities (available, opportunities_profile).
 - The entire process of recruitment is only completed once the candidate starts his duties.
 ---
@@ -105,13 +105,13 @@
 * People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
 
 - Q&A
-- Presenting first draft for company presentation
+- Presenting the first draft for company presentation
 - Suggestions and Establishing Points
   - Seniority → Qualitative
-  - CS has a qualitative r
-  - Explain the diagrams better
-  - Profile creation date is a timestamp that remotes to the creation of the candidate's profile
+  - Service Center has its qualitative measurements
+  - Explain the diagrams better. 
+  - The profile creation date is a timestamp that remotes to the creation of the candidate's profile
   - Add a time range for skills for more specific querying
   - Create a backlog for recruitment
   - **Add support for *swim lanes*** → Horizontal grouping of opportunities
-  - Expose Functionalities on homepage to reduce clicks per page
+  - Expose Functionalities on the homepage to reduce clicks per page
