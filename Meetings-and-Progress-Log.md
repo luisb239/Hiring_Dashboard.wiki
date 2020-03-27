@@ -3,6 +3,7 @@
 * [Meeting 05/03/2020](#meeting-05032020)
 * [Meeting 16/03/2020](#meeting-16032020)
 * [Meeting 18/03/2020](#meeting-18032020)
+* [Meeting 19/03/2020](#meeting-19032020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -63,9 +64,9 @@
 - Add to assumptions the association of tasks with tests
 ---
 # Meeting 18/03/2020
-Date: 18/03/2020 14:30-15:00
-Location: Video Call
-People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+* Date: 18/03/2020 14:30-15:00
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
 
 - Presented initial prototype
 - Presented EA model. Agreed
@@ -97,3 +98,20 @@ People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
 - Each step will have its own notes: Technical Interview(interview details, score,...), Job Offer(Relevant remarks), Offer Accepted(Starting Date).
 - If the candidate wasn't able to follow all the required steps of a former opportunity (unavailability_reason) he might be available for other opportunities (available, opportunities_profile).
 - The entire process of recruitment is only completed once the candidate starts his duties.
+---
+# Meeting 19/03/2020
+* Date: 19/03/2020 16:00-16:30
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+- Q&A
+- Presenting first draft for company presentation
+- Suggestions and Establishing Points
+  - Seniority → Qualitative
+  - CS has a qualitative r
+  - Explain the diagrams better
+  - Profile creation date is a timestamp that remotes to the creation of the candidate's profile
+  - Add a time range for skills for more specific querying
+  - Create a backlog for recruitment
+  - **Add support for *swim lanes*** → Horizontal grouping of opportunities
+  - Expose Functionalities on homepage to reduce clicks per page
