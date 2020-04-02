@@ -4,6 +4,7 @@
 * [Meeting 16/03/2020](#meeting-16032020)
 * [Meeting 18/03/2020](#meeting-18032020)
 * [Meeting 19/03/2020](#meeting-19032020)
+* [Meeting 02/04/2020](#meeting-02042020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -115,3 +116,36 @@
   - Create a backlog for recruitment
   - **Add support for *swim lanes*** → Horizontal grouping of opportunities
   - Expose Functionalities on the homepage to reduce clicks per page
+---
+# Meeting 02/04/2020
+
+* Date: 02/04/2020 16:00-17:00
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Mafalda Nuneva, Paulo Monteiro, Pedro Tereso, Vera Conceição
+
+- Greetings
+
+- Approach
+
+- Potential Workflow
+
+- Prototype
+
+- Q&A
+
+  - Question: Who will associate a recruitment team to a request?
+    - Answer: The recruitment team leader at the moment
+  - Question: Is there any criteria for the candidates' evaluation score and seniority?
+    - Answer: The score is evaluated in a rank of 0 to 100 in percentages. The score is only specific to a couple of types of requests since some job offers don't have technical interviews.
+  - Question: Can the number of phases and attributes vary between requests?
+    - Yes, 2 requests can have a different number of phases.
+    - Attributes can also vary depending on the ongoing request.
+
+- Advice
+
+  - Add another phase → Process Finished.
+  - When assigning a candidate to a request, if the candidate has already had a first interview not long ago, on another request, the recruiter might choose to skip the first interview on the new request or copy the old interview information on to the new one.
+  - Typified attributes(Skill, State, State_CSL,..) → already in use.
+  - History of unavailability reasons (Process).
+    - The recruitment team has a leader. The leader has access to all requests created, he also assigns a recruitment team to a request. The leader can also assign one or more recruiters his position.
+  - Requests Profiles sent, this should predefine the workflows.
