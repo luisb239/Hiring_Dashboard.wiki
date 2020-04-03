@@ -5,6 +5,7 @@
 * [Meeting 18/03/2020](#meeting-18032020)
 * [Meeting 19/03/2020](#meeting-19032020)
 * [Meeting 02/04/2020](#meeting-02042020)
+* [Meeting 03/04/2020](#meeting-03042020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -149,3 +150,24 @@
   - History of unavailability reasons (Process).
     - The recruitment team has a leader. The leader has access to all requests created, he also assigns a recruitment team to a request. The leader can also assign one or more recruiters his position.
   - Requests Profiles sent, this should predefine the workflows.
+---
+# Meeting 03/04/2020
+
+* Date: 03/04/2020 16:00-16:30
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+Question: Endpoints → Query Strings or Path?
+
+- pull query logic to the server's side
+- more endpoints = more work to be done on the server's side
+- more query strings = more work to be done on the client's side
+
+Question: Export data functionality
+
+- How hard would it be?
+  - The functionality wouldn't be too hard to implement with the help of some libraries for Angular or Node.js
+- How necessary is it?
+  - Very interesting functionality, although we can assume it's mostly Optional
+- Predefined phases for fixed requested profiles
+  - When creating a request the job owner will choose a predefined template. This template contains a series of other predefined phases which will establish the template workflow.
