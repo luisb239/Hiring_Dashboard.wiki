@@ -6,6 +6,8 @@
 * [Meeting 19/03/2020](#meeting-19032020)
 * [Meeting 02/04/2020](#meeting-02042020)
 * [Meeting 03/04/2020](#meeting-03042020)
+* [Meeting 09/04/2020](#meeting-09042020)
+* [Meeting 17/04/2020](#meeting-17042020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -171,3 +173,90 @@ Question: Export data functionality
   - Very interesting functionality, although we can assume it's mostly Optional
 - Predefined phases for fixed requested profiles
   - When creating a request the job owner will choose a predefined template. This template contains a series of other predefined phases which will establish the template workflow.
+---
+# Meeting 09/04/2020
+
+* Date: 09/04/2020 17:00-17:30
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+- Do a challenge of the model by using the report
+- Salary trend attribute present in the last phase (Company's proposal)
+- Reduce the number of attributes by making some of them primaries
+- Possibility of integrating another project (User validation and authentication)
+---
+# Meeting 17/04/2020
+
+* Date: 17/04/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+- [x] Where to figure out the status code to the response (API or Service)
+
+  - API should apply the status code
+
+- [x] Convert query string into a database query
+  - Code example provided by João Pereira
+```javascript
+  'use strict'
+  const debug = require('debug')('allocations-dal-postgres')
+
+  class AllocationsDAO {
+      static init(database) {
+          return new AllocationsDAO(database)
+      }
+
+      constructor(database) {
+          this.database = database
+      }
+
+      async getAllocation(activityId, personId, start, end) { 
+          const query = {
+              name: 'GetAllocation',
+              text: 
+                  'SELECT * ' + 
+                  'FROM v_allocated ' + 
+                  'WHERE (activity_id = $1 OR $1 is null) AND (person_id = $2 OR $2 is null) ' + 
+                  'AND ("until" > $3 OR $3 is null) AND ("from" < $4 OR $4 is null)',
+              values: [activityId, personId, start, end]
+          }
+
+          debug(`:: query ${JSON.stringify(query)}`)
+
+          const result = await this.database.query(query) 
+
+          if(result.rowCount){
+              return result.rows.map(entry => extract(entry))
+          }
+          return null
+      }
+  }
+
+  function extract(result) {
+      return {
+          person: result.person,
+          activity: result.activity,
+          profile: result.profile,
+          seniority: result.seniority,
+          description: result.description,
+          personId: result.person_id,
+          activityId: result.activity_id,
+          profileId: result.profile_id,
+          from: result.from,
+          until: result.until
+      }
+  }
+  module.exports = { AllocationsDAO }
+```
+
+- [x] Map database tables and attributes in a separate module in the server
+
+  - Separate into smaller modules
+
+- [x] Swagger trial terminated
+
+  - Try Postman
+
+- [x] Webpack?
+
+  - [Not necessary, Angular already delivers a built-in alternative](https://angular.io/cli/build)
