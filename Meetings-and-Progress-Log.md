@@ -8,6 +8,7 @@
 * [Meeting 03/04/2020](#meeting-03042020)
 * [Meeting 09/04/2020](#meeting-09042020)
 * [Meeting 17/04/2020](#meeting-17042020)
+* [Meeting 20/04/2020](#meeting-20042020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -198,55 +199,55 @@ Question: Export data functionality
 - [x] Convert query string into a database query
   - Code example provided by João Pereira
 ```javascript
-  'use strict'
-  const debug = require('debug')('allocations-dal-postgres')
+  'use strict'
+  const debug = require('debug')('allocations-dal-postgres')
 
-  class AllocationsDAO {
-      static init(database) {
-          return new AllocationsDAO(database)
-      }
+  class AllocationsDAO {
+      static init(database) {
+          return new AllocationsDAO(database)
+      }
 
-      constructor(database) {
-          this.database = database
-      }
+      constructor(database) {
+          this.database = database
+      }
 
-      async getAllocation(activityId, personId, start, end) { 
-          const query = {
-              name: 'GetAllocation',
-              text: 
-                  'SELECT * ' + 
-                  'FROM v_allocated ' + 
-                  'WHERE (activity_id = $1 OR $1 is null) AND (person_id = $2 OR $2 is null) ' + 
-                  'AND ("until" > $3 OR $3 is null) AND ("from" < $4 OR $4 is null)',
-              values: [activityId, personId, start, end]
-          }
+      async getAllocation(activityId, personId, start, end) { 
+          const query = {
+              name: 'GetAllocation',
+              text: 
+                  'SELECT * ' + 
+                  'FROM v_allocated ' + 
+                  'WHERE (activity_id = $1 OR $1 is null) AND (person_id = $2 OR $2 is null) ' + 
+                  'AND ("until" > $3 OR $3 is null) AND ("from" < $4 OR $4 is null)',
+              values: [activityId, personId, start, end]
+          }
 
-          debug(`:: query ${JSON.stringify(query)}`)
+          debug(`:: query ${JSON.stringify(query)}`)
 
-          const result = await this.database.query(query) 
+          const result = await this.database.query(query) 
 
-          if(result.rowCount){
-              return result.rows.map(entry => extract(entry))
-          }
-          return null
-      }
+          if(result.rowCount){
+              return result.rows.map(entry => extract(entry))
+          }
+          return null
+      }
   }
 
-  function extract(result) {
-      return {
-          person: result.person,
-          activity: result.activity,
-          profile: result.profile,
-          seniority: result.seniority,
-          description: result.description,
-          personId: result.person_id,
-          activityId: result.activity_id,
-          profileId: result.profile_id,
-          from: result.from,
-          until: result.until
-      }
+  function extract(result) {
+      return {
+          person: result.person,
+          activity: result.activity,
+          profile: result.profile,
+          seniority: result.seniority,
+          description: result.description,
+          personId: result.person_id,
+          activityId: result.activity_id,
+          profileId: result.profile_id,
+          from: result.from,
+          until: result.until
+      }
   }
-  module.exports = { AllocationsDAO }
+  module.exports = { AllocationsDAO }
 ```
 
 - [x] Map database tables and attributes in a separate module in the server
@@ -260,3 +261,14 @@ Question: Export data functionality
 - [x] Webpack?
 
   - [Not necessary, Angular already delivers a built-in alternative](https://angular.io/cli/build)
+---
+# Meeting 20/04/2020
+
+* Date: 20/04/2020 16:00-16:30
+* Location: Video Call
+* People: Diogo Botelho, Filipe Freitas, Gonçalo Pestana, José Simão, João Barata, João Pereira, Luís Barros, Pedro Tereso, Tiago Matias
+
+- First meeting regarding the integration of the Authentication and Authorization project
+- Presented project needs
+- Addressed the possibility of Office 365 being added to the other team's project
+- Established meetings for better integration and workflow between projects
