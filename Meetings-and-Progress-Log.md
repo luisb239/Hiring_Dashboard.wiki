@@ -289,7 +289,8 @@ Question: Export data functionality
     - Named Prepared Statement
       - Allows the query execution plan to be cached on the PostgreSQL server on a per-connection basis.
 
-## Choose a style and use it in the project (semicolon, camelCase)
+## Suggestions
+- Choose a style and use it in the project (semicolon, camelCase)
   - Possible integration of a *checkstyle* mechanism to enforce it
 - Circular dependency between modules its not desirable
   - Solution → Convert dependencies relations into a tree
