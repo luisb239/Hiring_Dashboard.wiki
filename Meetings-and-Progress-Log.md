@@ -316,7 +316,7 @@ Question: Export data functionality
   - This repository will contain the latest version of their code
   - Any issues/questions that may arrive should be addressed with the other group
 ---
-# In-Team Meeting 2/2 24/04/2020
+# In-Team Meeting (2/2) 24/04/2020
 
 * Date: 24/04/2020 17:00-17:10
 * Location: Video Call
