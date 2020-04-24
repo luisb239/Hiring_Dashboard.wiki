@@ -9,6 +9,9 @@
 * [Meeting 09/04/2020](#meeting-09042020)
 * [Meeting 17/04/2020](#meeting-17042020)
 * [Meeting 20/04/2020](#meeting-20042020)
+* [In-Team Meeting (1/2) 24/04/2020](#in-team-meeting-12-24042020)
+* [Integration Meeting 24/04/2020](#integration-meeting-24042020)
+* [In-Team Meeting (2/2) 24/04/2020](#in-team-meeting-22-24042020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -272,3 +275,56 @@ Question: Export data functionality
 - Presented project needs
 - Addressed the possibility of Office 365 being added to the other team's project
 - Established meetings for better integration and workflow between projects
+---
+# In-Team Meeting (1/2) 24/04/2020
+
+* Date: 24/04/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+## Why are we using the module node-postgres instead of an ORM?
+  - We already have implemented several data access modules using the library, and there would be no great advantages justifying the implementation of the ORM
+  - node-postgres advantages
+    - Parameterized Query → Prevents SQL Injection
+    - Named Prepared Statement
+      - Allows the query execution plan to be cached on the PostgreSQL server on a per-connection basis.
+
+## Choose a style and use it in the project (semicolon, camelCase)
+  - Possible integration of a *checkstyle* mechanism to enforce it
+- Circular dependency between modules its not desirable
+  - Solution → Convert dependencies relations into a tree
+  - Assign a DAO (Data Access Object) for each current mapping, ORM style
+- Typify errors in service module → Allows the routes modules to build the response according to the error received.
+
+- Suggested the review of the code through the creation of a new git branch (Review)
+- Presented the first steps made towards the client app (Angular)
+  - The first problem encountered is the implementation of the swim lanes
+---
+# Integration Meeting 24/04/2020
+
+* Date: 24/04/2020 16:30-17:00
+* Location: Video Call
+* People: Diogo Botelho, Filipe Freitas, Gonçalo Pestana, José Simão, João Barata, João Pereira, Luís Barros, Pedro Tereso, Tiago Matias
+
+## How shall the project integration be done?
+  - In case Heroku is chosen for the Web API's deployment
+    - A private key should be given to the client app to authorize and protect the usage of the API
+
+- For now, the integration will be made locally
+- Our colleagues will supply their code and documentation needed to run their project
+  - This will be done using a private Github repository between all members of both groups
+  - This repository will contain the latest version of their code
+  - Any issues/questions that may arrive should be addressed with the other group
+---
+# In-Team Meeting 2/2 24/04/2020
+
+* Date: 24/04/2020 17:00-17:10
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, Luís Barros, Pedro Tereso
+
+## Progress Report
+
+- Define the problem being solved in a more in-depth way
+- Present a clear solution for it
+- Establish how close the project is to the initial plan presented in the project proposal
+
