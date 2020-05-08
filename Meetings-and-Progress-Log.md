@@ -12,6 +12,7 @@
 * [In-Team Meeting (1/2) 24/04/2020](#in-team-meeting-12-24042020)
 * [Integration Meeting 24/04/2020](#integration-meeting-24042020)
 * [In-Team Meeting (2/2) 24/04/2020](#in-team-meeting-22-24042020)
+* [Meeting 08/05/2020](#meeting-08052020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -328,4 +329,28 @@ Question: Export data functionality
 - Define the problem being solved in a more in-depth way
 - Present a clear solution for it
 - Establish how close the project is to the initial plan presented in the project proposal
+---
+# Meeting 08/05/2020
 
+* Date: 08/05/2020 16:00-16:30
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+## Functionalities / Views
+
+- Focus on the essentials, postpone the optional functionalities/improvements for later stages(after Beta Version). For example:
+  - Admin functionalities (Creation of Workflows, Phases, ...)
+
+## Database
+
+- Referenced tables, characterized with a single key column, were idealized to be simple and afterwards, in a more developed staged of the project, they can be improved, for example in the development of a Back-Office
+- Implement business logic in the server's business layer(application), not in the database(triggers/procedures).
+  - Consistent Node application
+  - Simpler database implementation
+
+## Project Integration
+
+- The best solution for the integration is the module not the API because:
+  - It can maintain the same session
+  - Using a remote web application to ensure our app's clients authentication isn't the most secure, since we have no guarantees to how our clients information is being stored and secured
+- The other project will adapt their scripts so it doesn't use MariaDb specific syntax, so that their clients have no issues using the module with other Database Managers
