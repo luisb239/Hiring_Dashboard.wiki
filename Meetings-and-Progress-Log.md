@@ -350,7 +350,7 @@ Question: Export data functionality
 
 ## Project Integration
 
-- The best solution for the integration is the module not the API because:
+- The best solution for the integration is the module, not the API because:
   - It can maintain the same session
-  - Using a remote web application to ensure our app's clients authentication isn't the most secure, since we have no guarantees to how our clients information is being stored and secured
-- The other project will adapt their scripts so it doesn't use MariaDb specific syntax, so that their clients have no issues using the module with other Database Managers
+  - Using a remote web application to ensure our app's clients authentication isn't the most secure since we have no guarantees to how our clients' information is being stored and secured
+- The other project will adapt their scripts so it doesn't use MariaDB specific syntax so that their clients have no issues using the module with other Database Managers
