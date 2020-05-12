@@ -13,6 +13,7 @@
 * [Integration Meeting 24/04/2020](#integration-meeting-24042020)
 * [In-Team Meeting (2/2) 24/04/2020](#in-team-meeting-22-24042020)
 * [Meeting 08/05/2020](#meeting-08052020)
+* [Meeting 12/05/2020](#meeting-12052020)
 ---
 # Meeting 04/03/2020
 * Date: 04/03/2020 17:00
@@ -354,3 +355,35 @@ Question: Export data functionality
   - It can maintain the same session
   - Using a remote web application to ensure our app's clients authentication isn't the most secure since we have no guarantees to how our clients' information is being stored and secured
 - The other project will adapt their scripts so it doesn't use MariaDB specific syntax and that their clients have no issues using the module with other Database Managers
+---
+# Meeting 12/05/2020
+
+* Date: 12/05/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, Luís Barros, Pedro Tereso
+
+## Views Presentation
+
+- Presented the updated board view, which is already connected to the server
+
+## Beta Report
+
+- Should be more detailed than the last report
+- Should present a structure identical to the Project and Seminar documents
+  - Divide into several sections
+    - Each will have a chapter pointing out the topics that will be discussed within the section
+  - Suggested chapters :
+    - Workflow
+    - Architecture
+    - Implementation (previously part of the architecture chapter)
+      - Explains every module in more detail
+    - Data Model
+      - Explains every entity and important relations
+
+## Project Structure
+
+- Rename the controller module to interface
+- Entities should be grouped into more generic modules to facilitate readability
+- Database errors should be handled by the Dal and mapped into service known messages
+    - This is useful, for example, when the database used in the application changes
+- Parameter validation such as validation of their existence, their obligatoriness or their format should be done in the service layer
