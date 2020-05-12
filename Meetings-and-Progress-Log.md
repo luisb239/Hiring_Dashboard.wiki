@@ -382,8 +382,8 @@ Question: Export data functionality
 
 ## Project Structure
 
-- Rename the controller module to interface
-- Entities should be grouped into more generic modules to facilitate readability
+- Rename the controller layer to the interface layer
+- Entities should be grouped into more generic modules (in the service layer) to facilitate readability
 - Database errors should be handled by the Dal and mapped into service known messages
     - This is useful, for example, when the database used in the application changes
 - Parameter validation such as validation of their existence, their obligatoriness or their format should be done in the service layer
