@@ -391,7 +391,7 @@ Question: Export data functionality
 ---
 # Meeting 15/05/2020
 
-* Date: 15/05/2020 16:00-16:30
+* Date: 15/05/2020 16:00-16:15
 * Location: Video Call
 * People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
 
