@@ -1,4 +1,5 @@
 # Index
+* [Meeting 15/05/2020](#meeting-15052020)
 * [Meeting 12/05/2020](#meeting-12052020)
 * [Meeting 08/05/2020](#meeting-08052020)
 * [In-Team Meeting (2/2) 24/04/2020](#in-team-meeting-22-24042020)
@@ -387,3 +388,22 @@ Question: Export data functionality
 - Database errors should be handled by the Dal and mapped into service known messages
     - This is useful, for example, when the database used in the application changes
 - Parameter validation such as validation of their existence, their obligatoriness or their format should be done in the service layer
+---
+# Meeting 15/05/2020
+
+* Date: 15/05/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+Presented this week's progress:
+- Views
+  - All Requests
+  - Starting to prepare post requests → reading user input
+- Server
+  - Database implementation updated
+  - More info per endpoint → Fewer endpoints
+
+Notes:
+- By next week, a date should be defined to present a first draft of the final report;
+- It's important to start the integration of the authentication project, in order to discuss possible features and give feedback
+
