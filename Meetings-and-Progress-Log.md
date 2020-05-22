@@ -1,4 +1,5 @@
 # Index
+* [Meeting 22/05/2020](#meeting-22052020)
 * [Meeting 15/05/2020](#meeting-15052020)
 * [Meeting 12/05/2020](#meeting-12052020)
 * [Meeting 08/05/2020](#meeting-08052020)
@@ -405,5 +406,46 @@ Presented this week's progress:
 
 Notes:
 - By next week, a date should be defined to present a first draft of the final report;
-- It's important to start the integration of the authentication project, in order to discuss possible features and give feedback
+- It's important to start the integration of the authentication project, to discuss possible features and give feedback
+---
+# Meeting 22/05/2020
 
+* Date: 22/05/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, João Pereira, Luís Barros, Pedro Tereso
+
+## Weekly Updates
+
+- Create Requests finished
+
+- Candidate Card presents phase attributes
+
+- Server Libraries
+
+- Optimistic approach
+
+  - Catch errors and map them into a "service-readable" error and print it to the console
+
+    - [Joyent Errors](https://www.joyent.com/node-js/production/design/errors)
+
+  - The server should never lose track of the database original error
+
+## Questions
+
+- How to design Statistics View?
+
+  - Search Expandable/Pivot table
+
+    - [Getting started with Angular Pivot Grid using jQWidgets](https://medium.com/front-end-weekly/getting-started-with-angular-pivot-grid-using-jqwidgets-c721f512b9ed)
+
+    - [pivottable](https://www.npmjs.com/package/pivottable)
+
+- Present request details?
+
+  - Yes. Would also be useful to allow updates to the request
+
+## Suggestions
+
+- Focus on the report for now → (Beta Report Version → June 15th)
+  - Leave the code on hold → (Beta Demo → June 22nd - 27th)
+  - June 1st - Present the first report's draft → structure defined
