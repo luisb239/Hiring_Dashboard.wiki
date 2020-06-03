@@ -1,4 +1,5 @@
 # Index
+* [Meeting 03/06/2020](#meeting-03062020)
 * [Meeting 22/05/2020](#meeting-22052020)
 * [Meeting 15/05/2020](#meeting-15052020)
 * [Meeting 12/05/2020](#meeting-12052020)
@@ -449,3 +450,18 @@ Notes:
 - Focus on the report for now → (Beta Report Version → June 15th)
   - Leave the code on hold → (Beta Demo → June 22nd - 27th)
   - June 1st - Present the first report's draft → structure defined
+---
+# Meeting 03/06/2020
+
+* Date: 03/06/2020 16:15-16:35
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, Luís Barros, Pedro Tereso
+
+- Skip the Appreciation Notes section
+- Merge introduction sections into bigger ones, i.e: Introduction and Report's Organization
+- Problem Formulation:
+  - The section title should be adapted to fit in the project's context, i.e: Hiring Problem
+  - Terminology isn't necessarily an independent section, it could be introduced along with the problem formulation, in a small text describing the problem and its terminology
+  - We could close the Problem Formulation with the Workflow explanation currently present on the Functionalities section
+- Introduce functionalities with a small text and then explain them in greater detail
+- The Architecture section should be less generic and contain more context. The text must explain how the project makes use of the architecture.
