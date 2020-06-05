@@ -1,4 +1,5 @@
 # Index
+* [Meeting 05/06/2020](#meeting-05062020)
 * [Meeting 03/06/2020](#meeting-03062020)
 * [Meeting 22/05/2020](#meeting-22052020)
 * [Meeting 15/05/2020](#meeting-15052020)
@@ -465,3 +466,38 @@ Notes:
   - We could close the Problem Formulation with the Workflow explanation currently present on the Functionalities section
 - Introduce functionalities with a small text and then explain them in greater detail
 - The Architecture section should be less generic and contain more context. The text must explain how the project makes use of the architecture.
+---
+# Meeting 05/06/2020
+
+* Date: 05/06/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+# Key points
+
+- Beta Report Progress
+- Authentication endpoints in progress + project integration (Server-Side)
+- Card movements are now saved in the database
+- Pop up now shows phase attributes values and their type
+
+# Beta Report comments
+
+- Problem Formulation
+  - Split into key sections and then detail each section as much as we can
+  - Try to answer these questions:
+    - Why was the project proposed?
+    - What's the necessity/motivation behind it?
+    - What does the solution provide?
+    - Who's it for?
+    - In which context can the solution be applied?
+
+# Deployment
+
+Interesting platforms and tools for deployment:
+
+- Heroku: [https://www.heroku.com](https://www.heroku.com/)
+- Google Cloud: [https://cloud.google.com](https://cloud.google.com/)
+- Amazon AWS: [https://aws.amazon.com/pt](https://aws.amazon.com/pt/)
+- Azure: [https://azure.microsoft.com/pt-pt](https://azure.microsoft.com/pt-pt/)
+- Free SSL Certificates: [https://certbot.eff.org](https://certbot.eff.org/)
+- Free Domains: [http://www.dot.tk/pt/index.html](http://www.dot.tk/pt/index.html)
