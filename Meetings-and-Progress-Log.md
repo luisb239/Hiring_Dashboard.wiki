@@ -562,13 +562,13 @@ Interesting platforms and tools for deployment:
 
 ## Server
 
-- Interface/Web API
+### Interface/Web API
   - Introduce with a small text what express is, its imposed structure(Router,...), how it's being used, how the routes are handled and where are handled
     - Add some screenshots of the router and implemented routes
   - Explain what is a middleware and how it's used for user authentication
   - Explain the several layers in the interface. How the arguments are passed to the corresponding controller, what each controller does...
   - Try to give an example of an endpoint, how it interacts with the server, and refer to the appendix(API documentation)
-- Business/Service & DAL
+### Business/Service & DAL
   - Clarify further each implemented module and their responsibility
   - Describe the process of an endpoint execution i.e.:
     - What does the function receive as parameters what does it map into and what is its returned value
