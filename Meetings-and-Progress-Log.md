@@ -509,29 +509,29 @@ Interesting platforms and tools for deployment:
 * Location: Video Call
 * People: Filipe Freitas, Gonçalo Pestana, Luís Barros, Pedro Tereso
 
-## General Suggestions
+# General Suggestions
 
-- Always make the reference to each figure used.
+- Always refer to each figure used.
   - "In figure X.X ...", "As shown in figure X.X ...", ...
 - Add an appendix section containing the application's web API documentation
 - When showing code, explain in detail what it does
 
-## Abstract/Structure
+# Abstract/Structure
 
 - Blank pages shouldn't be numbered
 - Neither Abstract nor References should be chapters
 
-## Introduction
+# Introduction
 
 - Explain what Gfi is
 - Insert small introductions to Kanban related terms
 
-### Report's Organization
+## Report's Organization
 
 - Detail what will be presented in each chapter and with more detail
 - Present with more detail and refer chapter
 
-## Problem Formulation
+# Problem Formulation
 
 - Explain what a Kanban Board as well as swim lanes
 
@@ -541,7 +541,7 @@ Interesting platforms and tools for deployment:
 
   "Recruitment Process / Issues"
 
-## Functionalities
+# Functionalities
 
 - Further detail each functionality
 - Specify which users does the app support (Job Owners, Recruiters)
@@ -551,30 +551,30 @@ Interesting platforms and tools for deployment:
 - Add the functionality:
   - Ability to manage the process through drag and drop of the candidate's cards in the kanban board
 
-## Architecture
+# Architecture
 
-### Software Architecture
+## Software Architecture
 
 - Don't overuse bullet points, use bolds on the top layer instead
   - This also grants more space for text
 
-## Implementation
+# Implementation
 
-### Server
+## Server
 
 - Interface/Web API
   - Introduce with a small text what express is, its imposed structure(Router,...), how it's being used, how the routes are handled and where are handled
     - Add some screenshots of the router and implemented routes
   - Explain what is a middleware and how it's used for user authentication
   - Explain the several layers in the interface. How the arguments are passed to the corresponding controller, what each controller does...
-  - Try to give an example of an endpoint, how it interacts with the server, and make reference to the appendix(API documentation)
+  - Try to give an example of an endpoint, how it interacts with the server, and refer to the appendix(API documentation)
 - Business/Service & DAL
   - Clarify further each implemented module and their responsibility
   - Describe the process of an endpoint execution i.e.:
     - What does the function receive as parameters what does it map into and what is its returned value
   - Create a subsection to reference the error mapping done in each module
 
-### Client
+## Client
 
 - Give a small text on angular architecture/concepts
   - Describe enough for the reader to know the basics of components
