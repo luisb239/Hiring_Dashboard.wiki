@@ -1,4 +1,5 @@
 # Index
+* [Meeting 19/06/2020](#meeting-19062020)
 * [Meeting 12/06/2020](#meeting-12062020)
 * [Meeting 05/06/2020](#meeting-05062020)
 * [Meeting 03/06/2020](#meeting-03062020)
@@ -578,3 +579,18 @@ Interesting platforms and tools for deployment:
 
 - Give a small text on angular architecture/concepts
   - Describe enough for the reader to know the basics of components
+---
+# Meeting 19/06/2020
+
+* Date: 19/06/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+Date for dry run of the upcoming presentation ⇒ **Monday, June 22nd**
+
+## Suggestions
+
+- Discuss better solutions to suit the project's RBAC needs
+- Improve the general aesthetics of the application
+- Discuss final version delivery date
+
