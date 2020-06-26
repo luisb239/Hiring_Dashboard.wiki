@@ -615,9 +615,9 @@ Presented the beta version of the project.
 ---
 # Meeting 26/06/2020
 
-Date: 26/06/2020 16:00-16:30
-Location: Video Call
-People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+* Date: 26/06/2020 16:00-16:30
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
 
 # New Functionalities
 
