@@ -1,4 +1,6 @@
 # Index
+* [Meeting 26/06/2020](#meeting-26062020)
+* [Beta Demonstration 24/06/2020](#beta-demonstration-24062020)
 * [Meeting 19/06/2020](#meeting-19062020)
 * [Meeting 12/06/2020](#meeting-12062020)
 * [Meeting 05/06/2020](#meeting-05062020)
@@ -593,4 +595,48 @@ Date for dry run of the upcoming presentation ⇒ **Monday, June 22nd**
 - Discuss better solutions to suit the project's RBAC needs
 - Improve the general aesthetics of the application
 - Discuss final version delivery date
+---
+# Beta Demonstration 24/06/2020
 
+* Date: 24/06/2020 11:00-11:20
+* Location: Video Call
+* People: Fernando Sousa, Filipe Freitas, Gonçalo Pestana, José Simão, João Pereira, Luís Barros, Pedro Tereso
+
+Presented the beta version of the project.
+
+# Critics/Suggestions
+
+- Substitute code images for text;
+- Add more figures and schemas to represent subjects instead of code;
+- Change hardware architecture's chapter name. The architecture doesn't represent the hardware in its integrity;
+- Refer to the difficulties encountered along with the project;
+- Give more emphasis to request's workflow in the presentation;
+- Show how the integration is being done (code-wise and image-wise)
+---
+# Meeting 26/06/2020
+
+Date: 26/06/2020 16:00-16:30
+Location: Video Call
+People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+# New Functionalities
+
+Presented 3 new functionalities that are being implemented:
+
+- Statistics
+- Homepage
+- Create a Candidate with CV
+  - Store CV name and mimetype in database
+  - Suggested new endpoint solely responsible for sending the CV to the client
+    - Use express ```sendFile()``` method
+
+## Email Notifications
+
+Discussed how to approach the notification system, to be implemented in the application
+
+- Nodemailer: the tool likely to be used
+
+### Suggestions
+
+- Configure test email
+- Save the configuration transporter fields in a "Config" table in the database
