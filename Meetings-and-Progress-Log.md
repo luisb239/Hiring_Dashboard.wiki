@@ -1,4 +1,5 @@
 # Index
+* [Meeting 10/07/2020](#meeting-10072020)
 * [Meeting 26/06/2020](#meeting-26062020)
 * [Beta Demonstration 24/06/2020](#beta-demonstration-24062020)
 * [Meeting 19/06/2020](#meeting-19062020)
@@ -640,3 +641,36 @@ Discussed how to approach the notification system, to be implemented in the appl
 
 - Configure test email
 - Save the configuration transporter fields in a "Config" table in the database
+---
+# Meeting 10/07/2020
+
+* Date: 10/07/2020 16:00-16:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+## New Functionalities
+
+- Create Candidates implemented
+- Candidate's CV can now be downloaded from the candidate detail view
+- Statistics
+  - Data is now being read from the database
+  - Suggested that the table should reduce font and icon size when presented in smaller devices
+  - Functionalities to implement
+    - Save and import JSON file from local storage
+    - Save multiple filter configs to the database using different names
+- Nodemailer
+  - Avoid spam emails
+    - Try with a Gmail account (instead of Sendinblue) or use Sendgrid ([https://sendgrid.com/](https://sendgrid.com/))
+- Server Configurations file
+- Pagination on All Requests View to be implemented in the future
+
+## Suggestions and Notes
+
+- Update meeting with the Gfi members ⇒ End of July (27th onwards)
+- Ensure that all pages can be viewed in any device and orientation
+  - Add "breakpoints" in CSS to limit the font size according to the screen dimensions
+  - Alter and/or limit component's display for different screen setups
+- When possible, deploy the application in Heroku
+- Add SonarQube or SonarCloud to the build pipeline
+  - SonarQube: [https://www.sonarqube.org/](https://www.sonarqube.org/)
+  - SonarCloud: [https://sonarcloud.io/](https://sonarcloud.io/)
