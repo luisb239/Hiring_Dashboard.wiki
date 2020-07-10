@@ -660,17 +660,17 @@ Discussed how to approach the notification system, to be implemented in the appl
     - Save multiple filter configs to the database using different names
 - Nodemailer
   - Avoid spam emails
-    - Try with a Gmail account (instead of Sendinblue) or use Sendgrid ([https://sendgrid.com/](https://sendgrid.com/))
+    - Try with a Gmail account (instead of Sendinblue) or use Sendgrid ([https://sendgrid.com](https://sendgrid.com))
 - Server Configurations file
 - Pagination on All Requests View to be implemented in the future
 
 ## Suggestions and Notes
 
-- Update meeting with the Gfi members ⇒ End of July (27th onwards)
+- **Update meeting with the Gfi members ⇒ End of July (27th onwards)**
 - Ensure that all pages can be viewed in any device and orientation
   - Add "breakpoints" in CSS to limit the font size according to the screen dimensions
   - Alter and/or limit component's display for different screen setups
 - When possible, deploy the application in Heroku
 - Add SonarQube or SonarCloud to the build pipeline
-  - SonarQube: [https://www.sonarqube.org/](https://www.sonarqube.org/)
-  - SonarCloud: [https://sonarcloud.io/](https://sonarcloud.io/)
+  - SonarQube: [https://www.sonarqube.org](https://www.sonarqube.org)
+  - SonarCloud: [https://sonarcloud.io](https://sonarcloud.io)
