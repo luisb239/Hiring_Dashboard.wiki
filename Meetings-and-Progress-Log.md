@@ -1,4 +1,5 @@
 # Index
+* [Meeting 17/07/2020](#meeting-17072020)
 * [Meeting 10/07/2020](#meeting-10072020)
 * [Meeting 26/06/2020](#meeting-26062020)
 * [Beta Demonstration 24/06/2020](#beta-demonstration-24062020)
@@ -674,3 +675,23 @@ Discussed how to approach the notification system, to be implemented in the appl
 - Add SonarQube or SonarCloud to the build pipeline
   - SonarQube: [https://www.sonarqube.org](https://www.sonarqube.org)
   - SonarCloud: [https://sonarcloud.io](https://sonarcloud.io)
+---
+# Meeting 17/07/2020
+
+* Date: 17/07/2020 16:00-16:15
+* Location: Video Call
+* People: Filipe Freitas, João Pereira, Luís Barros, Pedro Tereso
+
+## This week's progress
+
+- Statistics
+  - Save and load functionalities implemented
+    - The user can save/load the statistics configurations in a JSON file.
+  - Save and load statistics configurations
+    - The user can save, and load, the configurations(fields, formats, options), given a name to the configurations profile.
+- Responsive Views (except for all requests and candidate details)
+  - **All Requests:** For small displays on portrait mode, move the filter tab above the table and only present few columns such as Description, Project and Profile.
+
+## Notes
+
+- Missing minor fix to the statistics save functionality. Instead of immediately downloading a file, it should give the user the chance to save the file in his device.
