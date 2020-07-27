@@ -1,4 +1,5 @@
 # Index
+* [Meeting 27/07/2020](#meeting-27072020)
 * [Meeting 17/07/2020](#meeting-17072020)
 * [Meeting 10/07/2020](#meeting-10072020)
 * [Meeting 26/06/2020](#meeting-26062020)
@@ -695,3 +696,29 @@ Discussed how to approach the notification system, to be implemented in the appl
 ## Notes
 
 - Missing minor fix to the statistics save functionality. Instead of immediately downloading a file, it should give the user the chance to save the file in his device.
+---
+# Meeting 27/07/2020
+
+* Date: 27/07/2020 14:00-14:30
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+Dry run of the upcoming Thursday presentation.
+
+## Progress
+
+- All views are now responsive
+- New Alerts
+- Status is now displayed on the cards
+
+## Suggestions/Notes
+
+- Present a list with all missing features (ordered by priority)
+- Present richer examples
+- Be more explicit on some components
+- Emphasise the board columns connection to the candidates
+
+## User management
+
+- Can be done using the Authization Web Application ⇒ Back Office
+- Test the need for another server dedicated to this application
