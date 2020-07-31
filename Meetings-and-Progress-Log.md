@@ -1,4 +1,5 @@
 # Index
+* [Meeting 30/07/2020](#meeting-30072020)
 * [Meeting 27/07/2020](#meeting-27072020)
 * [Meeting 17/07/2020](#meeting-17072020)
 * [Meeting 10/07/2020](#meeting-10072020)
@@ -722,3 +723,16 @@ Dry run of the upcoming Thursday presentation.
 
 - Can be done using the Authization Web Application ⇒ Back Office
 - Test the need for another server dedicated to this application
+---
+# Meeting 30/07/2020
+
+* Date: 30/07/2020 15:30-16:15
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Paulo Monteiro, Pedro Tereso
+
+Application Presentation to company stakeholder:
+
+- Current functionalities presented;
+- Also talked about features to be implemented next.
+
+Suggested another presentation to be scheduled for second stakeholder who could not be present.
