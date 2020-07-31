@@ -738,6 +738,7 @@ Application Presentation to company stakeholder:
 - Also talked about features to be implemented next.
 
 Suggested another presentation to be scheduled for second stakeholder who could not be present.
+
 ---
 # 1st Meeting 31/07/2020
 
@@ -758,7 +759,7 @@ Define strategies for concurrency situations:
 
 - Filter requests on board
 - Pagination on All requests
-- Create more real-life like email to test if the email can arrive to the user's inbox
+- Create more "real-life" like email to test if the email can arrive to the user's inbox
 
 ---
 # 2nd Meeting 31/07/2020
@@ -774,3 +775,5 @@ August 15th ⇒ End of Application Development
 September 1st ⇒ Conclusion of the report
 
 Until September 12th ⇒ Retouch report
+
+[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
