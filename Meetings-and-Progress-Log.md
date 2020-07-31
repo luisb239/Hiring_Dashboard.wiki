@@ -1,4 +1,6 @@
 # Index
+* [2nd Meeting 31/07/2020](#2nd-meeting-31072020)
+* [1st Meeting 31/07/2020](#1st-meeting-31072020)
 * [Meeting 30/07/2020](#meeting-30072020)
 * [Meeting 27/07/2020](#meeting-27072020)
 * [Meeting 17/07/2020](#meeting-17072020)
@@ -736,3 +738,39 @@ Application Presentation to company stakeholder:
 - Also talked about features to be implemented next.
 
 Suggested another presentation to be scheduled for second stakeholder who could not be present.
+---
+# 1st Meeting 31/07/2020
+
+* Date: 31/07/2020 16:00-16:40
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+Alphabetically sort the candidates cards;
+
+Define strategies for concurrency situations:
+
+- Smash old updates or preserve first arrival and warn second comers?
+  - Most interesting strategy would be the latter however it's more complex
+  - Timestamps should be implemented
+- Explain the situation and it's resolution on the report with bibliography
+
+# To-do
+
+- Filter requests on board
+- Pagination on All requests
+- Create more real-life like email to test if the email can arrive to the user's inbox
+
+---
+# 2nd Meeting 31/07/2020
+
+* Date: 31/07/2020 17:00-17:30
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, Luís Barros, Pedro Tereso
+
+# Delivery Calendar
+
+August 15th ⇒ End of Application Development
+
+September 1st ⇒ Conclusion of the report
+
+Until September 12th ⇒ Retouch report
