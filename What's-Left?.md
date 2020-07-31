@@ -1,5 +1,3 @@
-# What's Left?
-
 What's numbered is what we currently consider important functionalities and the non-numbered ones are considered optional.
 
 1. Email Notifications
