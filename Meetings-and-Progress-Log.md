@@ -1,4 +1,5 @@
 # Index
+* [Meeting 07/08/2020](#meeting-07082020)
 * [2nd Meeting 31/07/2020](#2nd-meeting-31072020)
 * [1st Meeting 31/07/2020](#1st-meeting-31072020)
 * [Meeting 30/07/2020](#meeting-30072020)
@@ -777,3 +778,53 @@ September 1st ⇒ Conclusion of the report
 Until September 12th ⇒ Retouch report
 
 [What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
+
+---
+# Meeting 07/08/2020
+
+* Date: 07/08/2020 16:00-16:50
+* Location: Video Call
+* People: Gonçalo Pestana, João Pereira, Luís Barros, Pedro Tereso
+
+## This week's progress
+
+Presented new funtionalities:
+
+- Update Candidate
+- Update Request
+- Notifications
+    - Seperate text template from logic
+- All Requests Pagination
+    - Implementation should rely on db pagination
+    - Code example
+
+    ```sql
+    postgres: LIMIT $${++this.parameterCount} OFFSET $${++this.parameterCount}
+    ```
+
+    ```jsx
+    this.text.push({
+    	name:'.pag.',
+    	text:` LIMIT $${++this.parameterCount} OFFSET $${++this.parameterCount}`,
+    	isPaginate: true })
+
+    this.values.push(+pageSize)
+    this.values.push(pageNumber * pageSize)
+    ```
+
+- Board Filters
+    - Should be a text search bar (autocomplete) instead of a dropdown menu
+
+- Concurrency (Not implemented)
+    - Application should generate timestamps for each database access and send them to the client
+    - Update can only be successfull if timestamp is greater (latest) than the one in the database
+
+## Suggestions
+
+- Delete Request (not really deleting the request, but transition it to the "Archived State". Or delete it but register the request in the table history, ex: HistoryRequest)
+- Admin/Recruitment Leader Kanban Board
+    - Both admin and Recruitment Team Leader should have access to all requests in the Kanban Board View
+        - Update the postgres query to make this possible
+- Role: Recruiter, Role Type: Team Leader
+    - Drop role type concept and introduce sub role.
+        - The authization module already suports role hierarchy
