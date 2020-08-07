@@ -828,3 +828,5 @@ Presented new funtionalities:
 - Role: Recruiter, Role Type: Team Leader
     - Drop role type concept and introduce sub role.
         - The authization module already suports role hierarchy
+
+[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
