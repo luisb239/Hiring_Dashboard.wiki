@@ -847,9 +847,8 @@ Presented new funtionalities:
 - Pagination implemented (client side + server side)
 
 - Board filter with search bar
-
-- User can search for requests given their description or workflow
-- The search bar works with autocomplete
+    - User can search for requests given their description or workflow
+    - The search bar works with autocomplete
 
 - Server now handles transactions for write operations;
 
@@ -872,7 +871,6 @@ Presented new funtionalities:
 ## Don't forget to mention in the report
 
 - How the concurrency strategy was implemented (advantages/disadvantages)
-
     - Process, Request and Candidate tables in database now have a timestamp column of the time of their creation or last update
     - If the client wants to update a resource, he must send a timestamp reguarding the timestamp in which he initially saw the resource
     - The server retrieves that timestamp and checks if that timestamp is greater than the timestamp of the resource in the database
