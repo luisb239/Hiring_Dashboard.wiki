@@ -1,4 +1,5 @@
 # Index
+* [Meeting 14/08/2020](#meeting-14082020)
 * [Meeting 07/08/2020](#meeting-07082020)
 * [2nd Meeting 31/07/2020](#2nd-meeting-31072020)
 * [1st Meeting 31/07/2020](#1st-meeting-31072020)
@@ -830,3 +831,56 @@ Presented new funtionalities:
         - The authization module already suports role hierarchy
 
 [What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
+
+---
+
+# Meeting
+
+* Date: 14/08/2020 16:00-16:30
+* Location: Video Call
+* People: João Pereira, Luís Barros, Pedro Tereso
+
+## Weekly updates
+
+- Pagination implemented (client side + server side)
+
+- Board filter with search bar
+
+- User can search for requests given their description or workflow
+- The search bar works with autocomplete
+
+- Server now handles transactions for write operations;
+
+- Server Concurrency Strategy Implemented
+    - Client view timestamp (of the time the data was seen)
+    - Timestamp sent in the request body due to the lack of granularity in the header If-Unmodified-Since (milliseconds vs seconds)
+    - Timestamp only applied to "root" tables i.e. : Process, Request and Candidate
+
+- Client side fully implemented with route guards 
+    - Admins can access all pages with no restrictions
+    - Recruiter Team Leaders can do everything except creating requests
+    - Job Owners can do everything except adding candidates to the system
+
+- Client Side Error Control
+    - Currently typifying the error and applying specific messages according to the situations
+    - 404's and 400's status codes are being mitigated by the client-side
+
+- Change the error status 412 (Precondition Failed) occurrences to the status 409 (Conflict)
+
+## Dont forget to mention in the report
+
+- How the concurrency strategy was implemented (advantages/disadvantages)
+
+    - Process, Request and Candidate tables in database now have a timestamp column of the time of their creation or last update
+    - If the client wants to update a resource, he must send a timestamp reguarding the timestamp in which he initially saw the resource
+    - The server retrieves that timestamp and checks if that timestamp is greater than the timestamp of the resource in the database
+    - If the timestamp sent by the client is greater then the resource hasnt been modified since the client last saw it → safe to update resource
+    - Otherwise the resource has already been modified, so the server must alert the client that the operation could not be performed (with a 409 status response), and the client must alert the user and refresh the resource.
+    - Disadvantages: The server must trust the client timestamp. The client could send a "misleading" timestamps...
+
+- Also mention other possible concurrency strategys, and their pros/cons
+    - Save timestamps in the user session
+    - Other strategies..
+
+- How the errors are being handled in the server-side
+    - Errors are being thrown as soon they come (pros/cons..)
