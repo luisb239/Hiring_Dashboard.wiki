@@ -867,7 +867,7 @@ Presented new funtionalities:
 
 - Change the error status 412 (Precondition Failed) occurrences to the status 409 (Conflict)
 
-## Dont forget to mention in the report
+## Don't forget to mention in the report
 
 - How the concurrency strategy was implemented (advantages/disadvantages)
 
@@ -884,3 +884,5 @@ Presented new funtionalities:
 
 - How the errors are being handled in the server-side
     - Errors are being thrown as soon they come (pros/cons..)
+
+[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
