@@ -885,4 +885,9 @@ Presented new funtionalities:
 - How the errors are being handled in the server-side
     - Errors are being thrown as soon they come (pros/cons..)
 
+- Following weeks:
+    - Finish the concurrency strategy (client side)
+    - **Focus on the report**
+    - Add tests and comments
+
 [What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
