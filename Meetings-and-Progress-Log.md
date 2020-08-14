@@ -840,6 +840,8 @@ Presented new funtionalities:
 * Location: Video Call
 * People: João Pereira, Luís Barros, Pedro Tereso
 
+[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
+
 ## Weekly updates
 
 - Pagination implemented (client side + server side)
@@ -886,8 +888,6 @@ Presented new funtionalities:
     - Errors are being thrown as soon they come (pros/cons..)
 
 - Following weeks:
-    - Finish the concurrency strategy (client side)
     - **Focus on the report**
+    - Finish the concurrency strategy (client side)
     - Add tests and comments
-
-[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
