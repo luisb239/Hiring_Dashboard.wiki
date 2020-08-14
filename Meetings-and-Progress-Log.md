@@ -840,9 +840,9 @@ Presented new funtionalities:
 * Location: Video Call
 * People: João Pereira, Luís Barros, Pedro Tereso
 
-[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
-
 ## Weekly updates
+
+[What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
 
 - Pagination implemented (client side + server side)
 
