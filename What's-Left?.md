@@ -13,7 +13,7 @@
     - [x] Server-side pagination
 6. [ ] **Concurrency Control Strategy**
     - [x] Defining the server strategy
-    - [x] Implement said strategy => [Current Server Strategy](https://github.com/luisb239/Hiring_Dashboard/wiki/Meetings-and-Progress-Log#meeting-14082020)
+    - [x] Implement said strategy → [Current Server Strategy](https://github.com/luisb239/Hiring_Dashboard/wiki/Meetings-and-Progress-Log#meeting-14082020)
     - [ ] Garantee that the timestamp isn't tempered with
     - [ ] Define conflict strategy for client-side
 7. [x] Role Based Access Control on the client side
