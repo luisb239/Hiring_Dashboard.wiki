@@ -1,4 +1,4 @@
-**The bullet points that have a checkbox are waht we currently consider important functionalities. The ones without said checkbox are being considered optional.**
+**The bullet points that have a checkbox are what we currently consider important functionalities. The ones without said checkbox are being considered optional.**
 
 
 1. [x] Deploy (Heroku or other..)
