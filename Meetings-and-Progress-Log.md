@@ -893,7 +893,7 @@ Presented new funtionalities:
 
 ---
 
-# Meeting
+# Meeting 21/08/2020
 
 * Date: 21/08/2020 16:00-16:30
 * Location: Video Call
