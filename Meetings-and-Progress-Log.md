@@ -1,4 +1,5 @@
 # Index
+* [Meeting 21/08/2020](#meeting-21082020)
 * [Meeting 14/08/2020](#meeting-14082020)
 * [Meeting 07/08/2020](#meeting-07082020)
 * [2nd Meeting 31/07/2020](#2nd-meeting-31072020)
@@ -889,3 +890,22 @@ Presented new funtionalities:
     - **Focus on the report**
     - Finish the concurrency strategy (client side)
     - Add tests and comments
+
+---
+
+# Meeting
+
+* Date: 21/08/2020 16:00-16:30
+* Location: Video Call
+* People: Gonçalo Pestana, Luís Barros, Pedro Tereso
+
+## Weekly Updates
+- Concurrency done (Board/PopUp/Candidate Details/Request Details)
+- Minor fixes to server endpoints
+- Overall improvements in client
+- Progress bar added
+
+### Next Week
+- Update Heroku deploy
+- Deploy User management Back-Office
+- Begin Final Report
