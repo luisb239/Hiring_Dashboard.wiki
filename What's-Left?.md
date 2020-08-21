@@ -22,7 +22,7 @@
    - [x] Add User To Request
 8. [x] Filters, Pagination or something to reduce the number of the Board requests
    - [x] Search bar for workflows or request descriptions
-9. [ ] **Implement the authization's Back Office for user management**
+9. [ ] **Deploy the authization's Back Office for user management**
 10. [ ] **Unit tests on server/client side (and maybe integration tests also?)**
 11. [ ] **More documentation (comments → server/client side)**
 12. [ ] **Finish, and polish, the API (documentation)**
