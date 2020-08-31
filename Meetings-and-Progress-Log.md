@@ -1,4 +1,5 @@
 # Index
+* [Meeting 31/08/2020](#meeting-31082020)
 * [Meeting 21/08/2020](#meeting-21082020)
 * [Meeting 14/08/2020](#meeting-14082020)
 * [Meeting 07/08/2020](#meeting-07082020)
@@ -911,3 +912,36 @@ Presented new funtionalities:
 - Begin Final Report
 
 [What's Left](https://github.com/luisb239/Hiring_Dashboard/wiki/What's-Left%3F)
+
+---
+
+# Meeting
+
+* Date: 31/08/2020 15:00-16:00
+* Location: Video Call
+* People: Filipe Freitas, Gonçalo Pestana, Luís Barros, Pedro Tereso
+
+## Aliveness Problem
+
+When the timestamp is generated on the client-side, the aliveness property can be violated.
+
+### Proposed Solution
+
+When a GET is done, check if the DB's timestamp is more recent that the client's one and if so, the timestamp sent to the client is the old timestamp + 1 millisecond.
+
+### Justification to why the client generates the timestamp
+
+Since this is an application to be used in a company domain, the server and the client's clocks will rarely be unaligned, therefore there is a lesser possibility of having a error.
+
+## Talk about
+
+- How to create users? What's needed? (Portal Azure) How to login?
+    - Talk with the other group (Wednesday 2nd September)
+- Pagination on All-Requests: From the Client to the Database
+- SonarQube and display a print that shows non-critical errors
+- Bring value to the interface of the application
+- Drag and Drop functionality on the board page, the corresponding tools and the complexity of it
+- Statistics
+    - Small introduction to the tool
+    - Explain all the table's fields and options
+    - What was implemented by the group and what is from the library
