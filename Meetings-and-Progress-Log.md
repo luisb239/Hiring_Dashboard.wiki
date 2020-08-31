@@ -915,7 +915,7 @@ Presented new funtionalities:
 
 ---
 
-# Meeting
+# Meeting 31/08/2020
 
 * Date: 31/08/2020 15:00-16:00
 * Location: Video Call
